@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>رتّل | مراحل تعليم القرآن</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Tahoma, Arial;
+    background:#f6f1e7;
+    color:#2e2e2e;
+}
+
+header{
+    background:#7cc7d3;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    padding:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.12);
+    cursor:pointer;
+    transition:all 0.25s ease;
+    border:2px solid transparent;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#7cc7d3;
+}
+
+.card:active{
+    transform:scale(0.97);
+    background:#eef8fa;
+}
+
+.level-title{
+    font-size:20px;
+    color:#4fa3b1;
+    margin-bottom:10px;
+}
+
+.details{
+    display:none;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.12);
+}
+
+.details h2{
+    color:#4fa3b1;
+}
+
+.details h3{
+    color:#4fa3b1;
+    margin-top:20px;
+}
+
+ul{
+    line-height:2.2;
+}
+
+/* الأزرار */
+.btn{
+    background:linear-gradient(135deg, #7cc7d3, #4fa3b1);
+    color:white;
+    border:none;
+    padding:12px 26px;
+    border-radius:30px;
+    font-size:15px;
+    cursor:pointer;
+    margin-top:20px;
+    transition:all 0.25s ease;
+    box-shadow:0 6px 12px rgba(0,0,0,0.2);
+    display:inline-block;
+    text-decoration:none;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn:active{
+    transform:scale(0.92);
+}
+
+.quran-text{
+    background:#faf7f0;
+    padding:20px;
+    border-radius:12px;
+    font-size:20px;
+    line-height:2.2;
+    margin-top:15px;
+}
+
+audio{
+    width:100%;
+    margin-top:15px;
+}
+
+footer{
+    background:#7cc7d3;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 مراحل تعليم القرآن</h1>
+<p>اختر مستواك وابدأ رحلة التعلّم</p>
+</header>
+
+<!-- زر العودة للرئيسية -->
+<div style="text-align:center; margin:20px;">
+    <a href="قران رئيسية.html" class="btn">🏠 العودة للصفحة الرئيسية</a>
+</div>
+
+<div class="container">
+
+<!-- الكروت -->
+<div id="levels" class="cards">
+
+<div class="card" onclick="openLevel('beginner')">
+<div class="level-title">🟢 المستوى المبتدئ</div>
+<p>تعلم الأساسيات خطوة خطوة</p>
+</div>
+
+<div class="card" onclick="openLevel('middle')">
+<div class="level-title">🟡 المستوى المتوسط</div>
+<p>تلاوة سور + أحكام التجويد + معاني الكلمات</p>
+</div>
+
+<div class="card" onclick="openLevel('advanced')">
+<div class="level-title">🔵 المستوى المتقدم</div>
+<p>اختبر تلاوتك وقراءتك</p>
+</div>
+
+</div>
+
+<!-- المبتدئ -->
+<div id="beginner" class="details">
+<h2>🟢 المستوى المبتدئ</h2>
+<p>هنا نتعلم الحروف، مخارجها، والحركات الأساسية للقراءة الصحيحة.</p>
+
+<h3>📌 الدروس:</h3>
+<ul>
+<li>الحروف الهجائية: أ ب ت ث …</li>
+<li>مخارج الحروف: من أين يخرج الصوت لكل حرف</li>
+<li>الفتحة – الضمة – الكسرة</li>
+<li>السكون والتنوين</li>
+<li>قراءة كلمات بسيطة: كَتَبَ – قَرَأَ – سَمِعَ</li>
+</ul>
+
+<button class="btn" onclick="goBack()">⬅ العودة</button>
+<a href="قران رئيسية.html" class="btn">🏠 الرئيسية</a>
+</div>
+
+<!-- المتوسط -->
+<div id="middle" class="details">
+<h2>🟡 المستوى المتوسط</h2>
+<p>في هذا المستوى نطبق الأحكام على سور محددة مع فهم معاني بعض الكلمات.</p>
+
+<h3>📌 سورة يس:</h3>
+<div class="quran-text">يس ۚ وَالْقُرْآنِ الْحَكِيمِ</div>
+<p>أحكام التجويد: المد الطبيعي على "يس"، الوقف على آخر الآية، التفخيم في "القرآن".</p>
+<p>معاني الكلمات: الحكيم = الكامل في القدرة والعلم</p>
+<audio controls src="https://download.quranicaudio.com/quran/abdullaah_3awwaad_al-juhaynee/036.mp3"></audio>
+
+<h3>📌 سورة البقرة:</h3>
+<div class="quran-text">الم ۚ ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ</div>
+<p>أحكام التجويد: المد في "الم"، الوقف على آخر الآية.</p>
+<p>معاني الكلمات: كتاب = مجموعة أوامر الله وهدايته</p>
+<audio controls src="https://download.quranicaudio.com/quran/abdullaah_3awwaad_al-juhaynee/002.mp3"></audio>
+
+<h3>📌 سورة الفرقان:</h3>
+<div class="quran-text">تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ</div>
+<p>أحكام التجويد: المد الطبيعي في "الَّذِي"، الوقف على آخر الآية.</p>
+<p>معاني الكلمات: الفرقان = التمييز بين الحق والباطل</p>
+<audio controls src="https://download.quranicaudio.com/quran/abdullaah_3awwaad_al-juhaynee/025.mp3"></audio>
+
+<button class="btn" onclick="goBack()">⬅ العودة</button>
+<a href="قران رئيسية.html" class="btn">🏠 الرئيسية</a>
+</div>
+
+<!-- المتقدم -->
+<div id="advanced" class="details">
+<h2>🔵 المستوى المتقدم</h2>
+<p>اختبر تلاوتك وقراءتك الآن:</p>
+<ul>
+<li>اقرأ سورة قصيرة أمام نفسك أو أمام معلم</li>
+<li>سجل صوتك لتعرف أخطاءك في التجويد</li>
+<li>ركز على الوقف والابتداء والتفخيم والترقيق</li>
+</ul>
+
+<button class="btn" onclick="goBack()">⬅ العودة</button>
+<a href="قران رئيسية.html" class="btn">🏠 الرئيسية</a>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 – رتّل | تعلم القرآن بخشوع</p>
+</footer>
+
+<script>
+function openLevel(id){
+    document.getElementById("levels").style.display="none";
+    document.querySelectorAll(".details").forEach(d=>d.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+
+function goBack(){
+    document.getElementById("levels").style.display="grid";
+    document.querySelectorAll(".details").forEach(d=>d.style.display="none");
+}
+</script>
+
+</body>
+</html>
